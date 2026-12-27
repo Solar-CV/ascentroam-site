@@ -10,14 +10,14 @@ export const SITE = {
   privacy: 'privacy.html',
   email: 'support@ascentroam.com',
   /** 静态兜底：浏览器取不到 GitHub API 时，首屏与下载区用这里的版本 / 体积。 */
-  version: '0.29.0',
-  size: '41 MB',
+  version: '0.29.5',
+  size: '40 MB',
   /**
    * 当前版本的 APK 直链兜底：浏览器取不到 GitHub API 时，按钮靠它保证永远可点。
    * 由 scripts/sync-release.mjs 在 CI 里每日同步（连同上面的 version / size），
    * 手动改也可以，改了记得和 App 最新 release 对齐。
    */
-  apkFallback: 'https://github.com/Solar-CV/AscentApp/releases/download/v0.29.0/ascentroam-v0.29.0-release.apk',
+  apkFallback: 'https://github.com/Solar-CV/AscentApp/releases/download/v0.29.5/ascentroam-v0.29.5-release.apk',
   /**
    * Google Play 入口。status 是唯一开关：
    *   'closed' = 封测中，按钮只展示不跳转
